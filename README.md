@@ -1,11 +1,14 @@
 # Industrial AI Fire & Smoke Hazard Detection System
 
+![Internship](https://img.shields.io/badge/WG_Tech_Solutions-FIRESENSE-10B981)
 ![Model](https://img.shields.io/badge/Model-YOLOv11%20%2B%20HSV%20Stage%202-red)
 ![mAP50](https://img.shields.io/badge/mAP%4050-71.7%25-brightgreen)
 ![Precision](https://img.shields.io/badge/Precision-74.5%25-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-Real-time **two-stage fire and smoke detection system** supporting industrial RTSP IP cameras, live USB webcams, and video playlists, combined with classical HSV color verification, geometric suppression, and a **reference multi-modal edge sensor-fusion module** for Raspberry Pi + Axelera M.2 deployment.
+Real-time **two-stage fire and smoke detection system (`FIRESENSE`)** developed during my **AI/ML Internship at WG Tech Solutions Pvt. Ltd (Jun 2026 – Aug 2026)** — supporting industrial RTSP IP cameras, live USB webcams, and video playlists, combined with classical HSV color verification, geometric suppression, and a **reference multi-modal edge sensor-fusion module** (vision + ambient temperature, targeting **sub-100 ms** alert latency on Raspberry Pi + Axelera M.2).
+
+> **Internship Scope (`FIRESENSE`):** Contributed to dataset curation & fine-tuning across **15,000+ labelled samples**, edge deployment planning (MobileNet-V2 + temperature sensor fusion), and real-time monitoring dashboards for industrial safety.
 
 ---
 
