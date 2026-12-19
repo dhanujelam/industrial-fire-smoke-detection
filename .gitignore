@@ -1,0 +1,33 @@
+# Secrets & local configs
+secrets.h
+arduino_secrets.h
+.env
+*.pem
+*.key
+
+# Build & IDE artifacts
+.pio/
+build/
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Outputs & logs
+*.log
+alerts/
+snapshots/
+output/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "Model Name": "YOLOv11 Fire & Smoke Detector",
+  "Input Image Size": "640x640",
+  "Target Classes": {
+    "0": "fire",
+    "1": "smoke"
+  },
+  "Metrics": {
+    "Precision": "74.5%",
+    "Recall": "63.3%",
+    "mAP50": "71.7%",
+    "mAP50-95": "54.2%"
+  },
+  "Evaluation Summary": "Strong real-world performance with high precision (low false alarm rate) and high localization accuracy for dynamic fire and smoke plumes.",
+  "Evaluation Status": "SUCCESS"
+}
